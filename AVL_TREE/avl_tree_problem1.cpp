@@ -7,6 +7,12 @@ second comand->cd .\AVL_TREE
 2nd comand->.\avl_tree.exe testcase_avl.txt output_avl.txt
 3rd comand-->Compare-Object (Get-Content output_avl.txt) (Get-Content expected_output_avl.txt)
 */
+/*
+when add git hub
+git add .
+git commit -m "description"
+git push
+*/
 #include <iostream>
 #include <fstream>
 #include <sstream>
